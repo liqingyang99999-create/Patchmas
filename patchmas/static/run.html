@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f4e9">
+  <title>Run receipt · Patchmas</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" crossorigin href="/Fraunces.ttf">
+  <link rel="preload" as="font" crossorigin href="/DMSans.ttf">
+  <link rel="stylesheet" href="/run.css">
+  <script type="module" src="/run.js"></script>
+</head>
+<body>
+<div class="page">
+  <header>
+    <a href="/" class="brand"><img src="/mark.svg" width="35" height="35" alt="">Patchmas</a>
+    <a href="/" class="back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Inbox</a>
+    <a href="/run.json" download="patchmas-run-2026-12-28.json" id="download" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/></svg> <span>Download </span>JSON
+    </a>
+  </header>
+  <p role="status" id="loading">Checking the archived run…</p>
+  <noscript>Enable JavaScript to compare the local records.</noscript>
+  <main hidden>
+    <article class="ticket">
+      <div class="face">
+        <svg class="knitting" aria-hidden="true" viewBox="0 0 420 38">
+          <defs>
+            <path id="cross" d="M0-17 5-12 0-5-5-12ZM17 0 12 5 5 0 12-5ZM0 17-5 12 0 5 5 12ZM-17 0-12-5-5 0-12 5ZM-10-10-5-9-4-4-9-5ZM10-10 9-5 4-4 5-9ZM-10 10-9 5-4 4-5 9ZM10 10 5 9 4 4 9 5ZM0-4 4 0 0 4-4 0Z"/>
+            <g id="motif">
+              <use href="#cross" x="42" fill="#ffdc8d"/>
+              <path d="M9 0 17-8 25 0 17 8ZM59 0 67-8 75 0 67 8Z" fill="#fffbda"/>
+              <path d="M-5 0 0-5 5 0 0 5Z" fill="#ff9b76"/>
+            </g>
+          </defs>
+          <g transform="translate(0 19)"><use href="#motif"/><use href="#motif" x="84"/><use href="#motif" x="168"/><use href="#motif" x="252"/><use href="#motif" x="336"/></g>
+        </svg>
+        <h1>Run receipt<span>.</span></h1>
+        <p class="date">Captured 28 Dec 2026 · UTC</p>
+        <div class="route">
+          <span>Fly.io Sprite</span><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10H36m-7-7 7 7-7 7"/></svg><span>GitHub connector</span>
+        </div>
+        <dl>
+          <div><dt>Projects</dt><dd>3</dd></div>
+          <div><dt>Releases</dt><dd>6</dd></div>
+          <div><dt>PyPI files</dt><dd>12</dd></div>
+        </dl>
+        <p class="caption">Public release notes matched to file metadata<br> archived on 26 Dec 2026.</p>
+      </div>
+      <div class="stub">
+        <span class="seal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>
+        <div><b>6 of 6 requests passed</b><p>Connector check · 06:53:13 UTC</p></div>
+        <code>HTTP 200</code>
+      </div>
+    </article>
+    <section aria-label="Run evidence">
+      <nav aria-label="Receipt sections">
+        <button id="releases-tab" data-view="releases" aria-controls="releases" aria-pressed="true">Releases</button>
+        <button id="history-tab" data-view="history" aria-controls="history" aria-pressed="false">Two scans</button>
+      </nav>
+      <div id="releases">
+        <h2>Six matching notes<span>.</span></h2>
+        <p class="lead">Each release matched its saved SHA-256 fingerprint.</p>
+        <div id="ledger"></div>
+      </div>
+      <div id="history" hidden>
+        <h2>One review kept<span>.</span></h2>
+        <p class="lead">HTTPX 0.29.0 stayed reviewed on the second scan.</p>
+        <ol>
+          <li><time>06:55:49 UTC</time><h3>Six releases found</h3><p>Patchmas fetched two stable versions per project.</p></li>
+          <li><span>Between scans</span><h3>HTTPX 0.29.0 marked reviewed</h3><p>A new agent instance reopened the same SQLite database.</p></li>
+          <li><time>06:55:51 UTC</time><h3>Six unchanged · zero reopened</h3><p>The note still matched. No repeat alert.</p></li>
+        </ol>
+        <p class="audit">An offline audit checked all six saved snapshots.</p>
+      </div>
+    </section>
+  </main>
+  <footer><p>Patchmas generated this receipt from a past run. All checks on this page use local records.</p><a href="/labels">Explore file requirements ↗</a></footer>
+</div>
+<dialog aria-labelledby="inspection">
+  <form method="dialog"><button aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form>
+  <h2 id="inspection"></h2>
+  <div id="details"></div>
+</dialog>
+</body>
+</html>

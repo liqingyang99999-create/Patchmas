@@ -1,0 +1,259 @@
+{
+  "retrieved_at": "2026-12-26T14:50:47Z",
+  "rechecked_at": "2026-12-26T15:15:48Z",
+  "rows": [
+    {
+      "repo": "encode/httpx",
+      "tag": "0.29.0",
+      "rid": 459577223,
+      "published": "2026-11-26T15:14:12Z",
+      "url": "https://github.com/encode/httpx/releases/tag/0.29.0",
+      "digest": "0d060bcae2924c121eca09523221f6762c00ac01f6d2c1a7b3da03d958d3cd17",
+      "name": "HTTPX",
+      "replay": [
+        "1c1823b7c36d7a2b6d13f91728e3577d1b7e129b844b03d0a801601531943915",
+        "8f25806a8ea9409eb53c0ae232b7b089637760ae1eaa12b0a79d4812a0770981"
+      ],
+      "observed_status": "urgent",
+      "note_floor": "3.10",
+      "capture": {
+        "url": "https://pypi.org/pypi/httpx/0.29.0/json",
+        "read_utc": "2026-12-26T19:26:35+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:35 GMT",
+        "sha256": "46de13fee15f4b35077382828b8a1f4eda038946f703ee0b4615679f3ce197ef",
+        "bytes": 9126
+      },
+      "metadata": {
+        "package": "httpx",
+        "version": "0.29.0",
+        "requires": ">=3.10",
+        "yanked": false,
+        "description_minimum": "3.9",
+        "files": [
+          {
+            "name": "httpx-0.29.0-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.10",
+            "yanked": false
+          },
+          {
+            "name": "httpx-0.29.0.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.10",
+            "yanked": false
+          }
+        ]
+      }
+    },
+    {
+      "repo": "encode/httpx",
+      "tag": "0.28.1",
+      "rid": 188917449,
+      "published": "2024-12-06T15:36:24Z",
+      "url": "https://github.com/encode/httpx/releases/tag/0.28.1",
+      "digest": "3d9baabe23db87fe7b8883c172cdd6de6fea395bdf7f0b58e51ff2982063fa12",
+      "name": "HTTPX",
+      "replay": [
+        "32a7811154020fba7cfd429b14c319b06033b30d0ab439457048b2efe657af62"
+      ],
+      "observed_status": "quiet",
+      "note_floor": null,
+      "capture": {
+        "url": "https://pypi.org/pypi/httpx/0.28.1/json",
+        "read_utc": "2026-12-26T19:26:36+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:36 GMT",
+        "sha256": "d0094038aa98955687867227cf32fc640f2ea0644a505d7741a1e1b77b751038",
+        "bytes": 9117
+      },
+      "metadata": {
+        "package": "httpx",
+        "version": "0.28.1",
+        "requires": ">=3.8",
+        "yanked": false,
+        "description_minimum": "3.8",
+        "files": [
+          {
+            "name": "httpx-0.28.1-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.8",
+            "yanked": false
+          },
+          {
+            "name": "httpx-0.28.1.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.8",
+            "yanked": false
+          }
+        ]
+      }
+    },
+    {
+      "repo": "pallets/flask",
+      "tag": "3.1.3",
+      "rid": 287999283,
+      "published": "2026-02-19T05:01:30Z",
+      "url": "https://github.com/pallets/flask/releases/tag/3.1.3",
+      "digest": "b16258ceba0848d42510f0e55a8cd0b32934a57ee19c174e82401b58a91b478b",
+      "name": "Flask",
+      "replay": [
+        "d2a21a7aa466859c34a6fe4ffc26a0b333ff652816e1a4b222e57340d117e816"
+      ],
+      "observed_status": "urgent",
+      "note_floor": null,
+      "capture": {
+        "url": "https://pypi.org/pypi/flask/3.1.3/json",
+        "read_utc": "2026-12-26T19:26:36+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:37 GMT",
+        "sha256": "782593ae20369a820d57d3311d04d54f805e40262b95448ce325a8cae182c354",
+        "bytes": 5088
+      },
+      "metadata": {
+        "package": "flask",
+        "version": "3.1.3",
+        "requires": ">=3.9",
+        "yanked": false,
+        "description_minimum": null,
+        "files": [
+          {
+            "name": "flask-3.1.3-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.9",
+            "yanked": false
+          },
+          {
+            "name": "flask-3.1.3.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.9",
+            "yanked": false
+          }
+        ]
+      }
+    },
+    {
+      "repo": "pallets/flask",
+      "tag": "3.1.2",
+      "rid": 241017558,
+      "published": "2025-08-19T21:03:31Z",
+      "url": "https://github.com/pallets/flask/releases/tag/3.1.2",
+      "digest": "89b4c42fa9864917b269321def3b003a210bd73b2da76f3043cb320766ab2028",
+      "name": "Flask",
+      "replay": [
+        "06c3ff5ee952584b70400b15e5da00a56205c03033854d75035e9bc398205996"
+      ],
+      "observed_status": "quiet",
+      "note_floor": null,
+      "capture": {
+        "url": "https://pypi.org/pypi/flask/3.1.2/json",
+        "read_utc": "2026-12-26T19:26:37+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:37 GMT",
+        "sha256": "8e4bce173151dc1f691b22390c3afb323cb97dae11dcf8d6a9d078ce7b841031",
+        "bytes": 7158
+      },
+      "metadata": {
+        "package": "flask",
+        "version": "3.1.2",
+        "requires": ">=3.9",
+        "yanked": false,
+        "description_minimum": null,
+        "files": [
+          {
+            "name": "flask-3.1.2-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.9",
+            "yanked": false
+          },
+          {
+            "name": "flask-3.1.2.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.9",
+            "yanked": false
+          }
+        ]
+      }
+    },
+    {
+      "repo": "pallets/click",
+      "tag": "8.5.1",
+      "rid": 436175847,
+      "published": "2026-11-06T17:38:44Z",
+      "url": "https://github.com/pallets/click/releases/tag/8.5.1",
+      "digest": "ae85ef5ff7fda093d1bb8a4a8a89e2deb68043b8f6c891dd92ea370db0b7dd50",
+      "name": "Click",
+      "replay": [
+        "0bf2f238925022a51841ec5361d3b1bec58ebf1d84e72296e6dcd7da368c86a4"
+      ],
+      "observed_status": "quiet",
+      "note_floor": null,
+      "capture": {
+        "url": "https://pypi.org/pypi/click/8.5.1/json",
+        "read_utc": "2026-12-26T19:26:38+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:38 GMT",
+        "sha256": "d6ec5ff9b41fc09d046eb431973dae2eec594dba3a853d03f369c4e3b2fde9b6",
+        "bytes": 4722
+      },
+      "metadata": {
+        "package": "click",
+        "version": "8.5.1",
+        "requires": ">=3.10",
+        "yanked": false,
+        "description_minimum": null,
+        "files": [
+          {
+            "name": "click-8.5.1-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.10",
+            "yanked": false
+          },
+          {
+            "name": "click-8.5.1.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.10",
+            "yanked": false
+          }
+        ]
+      }
+    },
+    {
+      "repo": "pallets/click",
+      "tag": "8.5.0",
+      "rid": 374801977,
+      "published": "2026-08-27T04:00:53Z",
+      "url": "https://github.com/pallets/click/releases/tag/8.5.0",
+      "digest": "79a25f14d48bfe99e92a97546734289cdf31a2e5a834f655872e23e7146bb487",
+      "name": "Click",
+      "replay": [
+        "edc5b1c8b42dbb1459f191172a24709606ebee15bfff938e60c417951a0ebaec"
+      ],
+      "observed_status": "urgent",
+      "note_floor": null,
+      "capture": {
+        "url": "https://pypi.org/pypi/click/8.5.0/json",
+        "read_utc": "2026-12-26T19:26:38+00:00",
+        "server_date": "Sat, 26 Dec 2026 19:26:39 GMT",
+        "sha256": "6fc33d0e534d89a788a0965bb5071ca0726a483747589201789b60babd602686",
+        "bytes": 4722
+      },
+      "metadata": {
+        "package": "click",
+        "version": "8.5.0",
+        "requires": ">=3.10",
+        "yanked": false,
+        "description_minimum": null,
+        "files": [
+          {
+            "name": "click-8.5.0-py3-none-any.whl",
+            "kind": "bdist_wheel",
+            "requires": ">=3.10",
+            "yanked": false
+          },
+          {
+            "name": "click-8.5.0.tar.gz",
+            "kind": "sdist",
+            "requires": ">=3.10",
+            "yanked": false
+          }
+        ]
+      }
+    }
+  ]
+}

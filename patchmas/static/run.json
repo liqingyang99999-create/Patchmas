@@ -1,0 +1,79 @@
+{
+  "format": "patchmas-run-v1",
+  "issuer": "Patchmas",
+  "kind": "Archived test, project-generated",
+  "source": {
+    "runtime": "Fly.io Sprite",
+    "connector": "GitHub",
+    "pinned": true
+  },
+  "connector_check": {
+    "at": "2026-12-28T06:53:13Z",
+    "get_count": 6,
+    "http_200": 6,
+    "oauth_scope_headers": "empty"
+  },
+  "releases": [
+    {
+      "repo": "pallets/click",
+      "tag": "8.5.1",
+      "published": "2026-11-06T17:38:44Z",
+      "notes_sha256": "ae85ef5ff7fda093d1bb8a4a8a89e2deb68043b8f6c891dd92ea370db0b7dd50"
+    },
+    {
+      "repo": "pallets/click",
+      "tag": "8.5.0",
+      "published": "2026-08-27T04:00:53Z",
+      "notes_sha256": "79a25f14d48bfe99e92a97546734289cdf31a2e5a834f655872e23e7146bb487"
+    },
+    {
+      "repo": "pallets/flask",
+      "tag": "3.1.3",
+      "published": "2026-02-19T05:01:30Z",
+      "notes_sha256": "b16258ceba0848d42510f0e55a8cd0b32934a57ee19c174e82401b58a91b478b"
+    },
+    {
+      "repo": "pallets/flask",
+      "tag": "3.1.2",
+      "published": "2025-08-19T21:03:31Z",
+      "notes_sha256": "89b4c42fa9864917b269321def3b003a210bd73b2da76f3043cb320766ab2028"
+    },
+    {
+      "repo": "encode/httpx",
+      "tag": "0.29.0",
+      "published": "2026-11-26T15:14:12Z",
+      "notes_sha256": "0d060bcae2924c121eca09523221f6762c00ac01f6d2c1a7b3da03d958d3cd17"
+    },
+    {
+      "repo": "encode/httpx",
+      "tag": "0.28.1",
+      "published": "2024-12-06T15:36:24Z",
+      "notes_sha256": "3d9baabe23db87fe7b8883c172cdd6de6fea395bdf7f0b58e51ff2982063fa12"
+    }
+  ],
+  "notes_hash_input": "UTF-8 release body with LF line endings and surrounding whitespace trimmed",
+  "pypi": "12 file records from a separate 2026-12-26 snapshot matched by release identity and notes digest",
+  "scans": [
+    {
+      "at": "2026-12-28T06:55:49Z",
+      "new": 6,
+      "unchanged": 0,
+      "get_count": 6
+    },
+    {
+      "at": "2026-12-28T06:55:51Z",
+      "new": 0,
+      "unchanged": 6,
+      "get_count": 6
+    }
+  ],
+  "review": {
+    "tag": "encode/httpx@0.29.0",
+    "retained": true,
+    "method": "Reopened the SQLite database in a fresh agent instance in the same process."
+  },
+  "audit": {
+    "verified_snapshots": 6,
+    "scope": "Local consistency only"
+  }
+}

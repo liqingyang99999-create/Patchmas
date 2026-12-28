@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f4e9">
+  <title>Patchmas · Your release sweater</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preload" as="font" crossorigin href="/Fraunces.ttf">
+  <link rel="preload" as="font" crossorigin href="/DMSans.ttf">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <button class="brand" type="button" data-action="inbox" aria-label="Patchmas inbox">
+        <img src="/mark.svg" width="36" height="36" alt="">Patchmas
+      </button>
+      <nav aria-label="Sections">
+        <button type="button" data-action="inbox">Inbox</button>
+        <button type="button" data-action="activity">Activity</button>
+        <button type="button" data-action="stack">My stack</button>
+        <a href="/run" class="runlink" target="_blank" rel="noopener noreferrer">Sprite run <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+      </nav>
+      <button id="source" class="source" type="button" data-action="about">Data source</button>
+    </header>
+    <main>
+      <section class="chart lit" aria-label="Interactive release sweater">
+        <div class="charthead">
+          <span id="chartstat"></span>
+          <button type="button" id="lights" data-action="lights" aria-pressed="true">Lights</button>
+        </div>
+        <div class="fabric">
+          <div id="snow" aria-hidden="true"></div>
+          <div class="loom">
+            <canvas id="knit" width="2000" height="1760" aria-hidden="true"></canvas>
+            <div id="patches"></div>
+          </div>
+        </div>
+        <div id="hoverlabel">Choose a patch to read the release</div>
+        <div class="legend">
+          <span class="urgent">Priority</span><span class="watch">Watch</span><span class="quiet">Quiet</span><span class="reviewed">Reviewed</span>
+        </div>
+      </section>
+      <section id="workspace" aria-label="Release review">
+        <div id="panel"><p>Reading the local archive…</p></div>
+      </section>
+    </main>
+    <a id="packageLink" href="/labels" target="_blank" rel="noopener noreferrer" hidden>
+      <span><strong>Check Python requirements <span aria-hidden="true">↗</span></strong><small id="packageCount"></small></span>
+      <span class="labelcap">PyPI snapshot · 26 Dec 2026 UTC</span>
+    </a>
+    <div class="notices">
+      <div id="toast" role="status" aria-live="polite" hidden></div>
+    </div>
+    <footer>
+      <div id="sourcefoot"></div>
+      <div class="exports">
+        <a href="/api/brief" download="patchmas-review.txt" id="brief">Download brief</a>
+        <a href="/api/receipt" download="patchmas-receipt.json" id="receipt">JSON receipt</a>
+      </div>
+    </footer>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript>Patchmas needs local JavaScript to draw the sweater and show the review queue.</noscript>
+</body>
+</html>

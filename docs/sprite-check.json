@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "time_utc": "2026-12-28T07:08:52Z",
+  "mode": "sprite",
+  "tests": {
+    "ran": 133,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "first_scan": {
+    "at": "2026-12-28T07:08:50Z",
+    "new": 6,
+    "edited": 0,
+    "reopened": 0,
+    "unchanged": 0,
+    "aged": 0,
+    "returned": 0,
+    "missing": 0,
+    "verified": 0,
+    "calls": 6
+  },
+  "second_scan": {
+    "at": "2026-12-28T07:08:52Z",
+    "new": 0,
+    "edited": 0,
+    "reopened": 0,
+    "unchanged": 6,
+    "aged": 0,
+    "returned": 0,
+    "missing": 0,
+    "verified": 0,
+    "calls": 6
+  },
+  "reviewed_public_tag": "encode/httpx@0.29.0",
+  "review_survived_restart_and_rescan": true,
+  "offline_audit": {
+    "mode": "sprite",
+    "checks": 2,
+    "verified_snapshots": 6,
+    "current_notes": 6,
+    "network_calls": 0,
+    "scope": "Local byte consistency only. This does not prove upstream authenticity."
+  },
+  "runtime_after_preview": "3.9",
+  "comparisons": [
+    {
+      "python": "3.9",
+      "below": 3,
+      "hold": 0,
+      "versions_below_min": [
+        "encode/httpx@0.29.0",
+        "pallets/click@8.5.1",
+        "pallets/click@8.5.0"
+      ]
+    },
+    {
+      "python": "3.10",
+      "below": 0,
+      "hold": 0,
+      "versions_below_min": []
+    }
+  ],
+  "file_evidence": [
+    {
+      "release": "encode/httpx@0.29.0",
+      "floor": "3.10",
+      "files": 2,
+      "state": "below",
+      "note_status": "urgent",
+      "combined_status": "urgent"
+    },
+    {
+      "release": "encode/httpx@0.28.1",
+      "floor": "3.8",
+      "files": 2,
+      "state": "meets",
+      "note_status": "quiet",
+      "combined_status": "quiet"
+    },
+    {
+      "release": "pallets/flask@3.1.3",
+      "floor": "3.9",
+      "files": 2,
+      "state": "meets",
+      "note_status": "urgent",
+      "combined_status": "urgent"
+    },
+    {
+      "release": "pallets/flask@3.1.2",
+      "floor": "3.9",
+      "files": 2,
+      "state": "meets",
+      "note_status": "quiet",
+      "combined_status": "quiet"
+    },
+    {
+      "release": "pallets/click@8.5.1",
+      "floor": "3.10",
+      "files": 2,
+      "state": "below",
+      "note_status": "quiet",
+      "combined_status": "urgent"
+    },
+    {
+      "release": "pallets/click@8.5.0",
+      "floor": "3.10",
+      "files": 2,
+      "state": "below",
+      "note_status": "urgent",
+      "combined_status": "urgent"
+    }
+  ],
+  "request_counts": [
+    6,
+    6
+  ],
+  "kind": "Second private test, summarized by Patchmas. No provider signature."
+}

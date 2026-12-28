@@ -1,0 +1,17 @@
+.patchmas/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.env
+.env*
+*.log
+*.pem
+*.key
+*.zip
+*.mp4
+*.wav
+*.webm
+.local/
+.DS_Store
+Thumbs.db

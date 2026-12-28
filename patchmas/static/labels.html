@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f4e9">
+  <meta name="referrer" content="no-referrer">
+  <title>Patchmas · Python requirements</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/labels.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="mast"><img alt="" src="/mark.svg" width="34" height="34">Patchmas<span id="series"></span></span>
+    <nav>
+      <input type="file" id="files" hidden accept="application/json,.json">
+      <button id="upload" class="line" type="button" disabled></button>
+      <button id="language" class="text" type="button" disabled></button>
+    </nav>
+  </header>
+  <section id="intake" aria-labelledby="intakeTitle">
+    <h1 id="intakeTitle" hidden></h1>
+    <p id="alert" role="status" aria-atomic="true" tabindex="-1">Opening the local snapshot…</p>
+    <div id="recovery" hidden>
+      <button id="retry" type="button"></button>
+      <button id="recover" type="button" class="text"></button>
+    </div>
+  </section>
+  <main id="app" hidden>
+    <section class="intro">
+      <div>
+        <div class="eyeline" id="mode"></div>
+        <h1 id="title"></h1>
+        <p id="lead"></p>
+      </div>
+      <div class="try">
+        <div class="buttons">
+          <label for="runtime">Python</label>
+          <select id="runtime"></select>
+          <button type="button" id="toggle"></button>
+        </div>
+        <p id="preview"></p>
+      </div>
+    </section>
+    <div class="workspace">
+      <div class="matrix">
+        <div id="totals" aria-live="polite"></div>
+        <div id="list"></div>
+        <p id="footnote"></p>
+        <div class="extra">
+          <button type="button" id="restore" class="text" hidden></button>
+          <button type="button" id="example" class="text" hidden></button>
+          <button type="button" id="save" class="text" disabled></button>
+        </div>
+      </div>
+      <section id="slip" tabindex="-1" aria-labelledby="selected"></section>
+    </div>
+    <footer><p id="about"></p><p id="dates"></p></footer>
+  </main>
+  <noscript>Local JavaScript is required. 请允许本地 JavaScript 运行。</noscript>
+</div>
+<script src="/labels.js"></script>
+</body>
+</html>
